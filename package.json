@@ -1,0 +1,35 @@
+{
+  "name": "truefit-blinds",
+  "version": "1.0.0",
+  "description": "TrueFit — Full-featured ecommerce website for custom blinds, shades & curtains. Built with Drupal 11 CMS architecture, AI-powered design assistant, portfolio manager, and React SDC components.",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve public -l 3000",
+    "dev": "npx live-server public --port=3000 --open=/index.html",
+    "preview": "npx serve public",
+    "lint:html": "npx html-validate public/index.html"
+  },
+  "keywords": [
+    "drupal",
+    "drupal-11",
+    "ecommerce",
+    "blinds",
+    "shades",
+    "curtains",
+    "window-treatments",
+    "portfolio",
+    "ai",
+    "sdc",
+    "react",
+    "frontend"
+  ],
+  "author": "TrueFit Blinds and Shades",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
